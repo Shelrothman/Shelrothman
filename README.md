@@ -1,7 +1,5 @@
 ![Header](https://github.com/user-attachments/assets/8c9ea7ec-231c-4dbc-ac10-ab511e40b7be)
 
-[![Shelrothman Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Shelrothman&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark)](https://readme-jokes.vercel.app)
-
 _Enjoy a random joke while you're here:_ 😹
 
 [![README Jokes](https://readme-jokes.vercel.app/api)](https://readme-jokes.vercel.app)
